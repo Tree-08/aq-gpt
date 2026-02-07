@@ -1,0 +1,196 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dadri Thermal Power Station",
+        "type": "coal",
+        "capacity_mw": 1820,
+        "operator": "NTPC",
+        "lat": 28.5547,
+        "lon": 77.5542,
+        "bbox": {
+          "south": 28.5497,
+          "north": 28.5597,
+          "west": 77.5472,
+          "east": 77.5612
+        },
+        "detection_confidence": 0.95,
+        "stack_height_m": 275,
+        "emission_rate_tph": 180
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5542,
+          28.5547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Badarpur Thermal Power Station",
+        "type": "coal",
+        "capacity_mw": 705,
+        "operator": "NTPC",
+        "lat": 28.5089,
+        "lon": 77.3033,
+        "bbox": {
+          "south": 28.5039,
+          "north": 28.5139,
+          "west": 77.2963,
+          "east": 77.3103
+        },
+        "detection_confidence": 0.92,
+        "stack_height_m": 220,
+        "emission_rate_tph": 85,
+        "status": "decommissioned"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3033,
+          28.5089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Indira Gandhi Super Thermal Power Project",
+        "type": "coal",
+        "capacity_mw": 2100,
+        "operator": "Aravali Power",
+        "lat": 28.2833,
+        "lon": 76.3167,
+        "bbox": {
+          "south": 28.2733,
+          "north": 28.2933,
+          "west": 76.3017,
+          "east": 76.3317
+        },
+        "detection_confidence": 0.97,
+        "stack_height_m": 275,
+        "emission_rate_tph": 220
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3167,
+          28.2833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pragati Power Station (Gas)",
+        "type": "gas",
+        "capacity_mw": 1371,
+        "operator": "Pragati Power Corp",
+        "lat": 28.6197,
+        "lon": 77.2028,
+        "bbox": {
+          "south": 28.6157,
+          "north": 28.6237,
+          "west": 77.1968,
+          "east": 77.2088
+        },
+        "detection_confidence": 0.89,
+        "stack_height_m": 60,
+        "emission_rate_tph": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2028,
+          28.6197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rajghat Power House",
+        "type": "coal",
+        "capacity_mw": 135,
+        "operator": "IPGCL",
+        "lat": 28.6406,
+        "lon": 77.2453,
+        "bbox": {
+          "south": 28.6376,
+          "north": 28.6436,
+          "west": 77.2413,
+          "east": 77.2493
+        },
+        "detection_confidence": 0.85,
+        "stack_height_m": 150,
+        "emission_rate_tph": 18,
+        "status": "decommissioned"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2453,
+          28.6406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Faridabad Gas Power Station",
+        "type": "gas",
+        "capacity_mw": 432,
+        "operator": "HPGCL",
+        "lat": 28.3844,
+        "lon": 77.3178,
+        "bbox": {
+          "south": 28.3804,
+          "north": 28.3884,
+          "west": 77.3128,
+          "east": 77.3228
+        },
+        "detection_confidence": 0.91,
+        "stack_height_m": 55,
+        "emission_rate_tph": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3178,
+          28.3844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aravali Power Station (Jhajjar)",
+        "type": "coal",
+        "capacity_mw": 1500,
+        "operator": "Aravali Power",
+        "lat": 28.2608,
+        "lon": 76.3056,
+        "bbox": {
+          "south": 28.2508,
+          "north": 28.2708,
+          "west": 76.2906,
+          "east": 76.3206
+        },
+        "detection_confidence": 0.94,
+        "stack_height_m": 275,
+        "emission_rate_tph": 160
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3056,
+          28.2608
+        ]
+      }
+    }
+  ]
+}

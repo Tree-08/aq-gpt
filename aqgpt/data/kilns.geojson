@@ -1,0 +1,133 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Narela",
+        "n_kilns": 25,
+        "status": "active",
+        "technology": "fixed_chimney"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.08,
+          28.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Bawana",
+        "n_kilns": 18,
+        "status": "active",
+        "technology": "fixed_chimney"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.02,
+          28.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Sonipat Border",
+        "n_kilns": 30,
+        "status": "active",
+        "technology": "btk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.05,
+          28.92
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Greater Noida",
+        "n_kilns": 22,
+        "status": "active",
+        "technology": "zigzag"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52,
+          28.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Ghaziabad East",
+        "n_kilns": 15,
+        "status": "active",
+        "technology": "fixed_chimney"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52,
+          28.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Faridabad South",
+        "n_kilns": 20,
+        "status": "active",
+        "technology": "btk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.35,
+          28.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Ballabgarh",
+        "n_kilns": 28,
+        "status": "active",
+        "technology": "btk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.32,
+          28.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiln Cluster - Jhajjar",
+        "n_kilns": 35,
+        "status": "active",
+        "technology": "btk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.85,
+          28.58
+        ]
+      }
+    }
+  ]
+}

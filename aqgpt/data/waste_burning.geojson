@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghazipur Landfill",
+        "type": "landfill",
+        "fires_per_month": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3267,
+          28.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bhalswa Landfill",
+        "type": "landfill",
+        "fires_per_month": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.155,
+          28.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Okhla Landfill",
+        "type": "landfill",
+        "fires_per_month": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.268,
+          28.515
+        ]
+      }
+    }
+  ]
+}

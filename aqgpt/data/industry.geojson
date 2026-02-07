@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Okhla Industrial Area",
+        "sector": "mixed",
+        "emission_intensity": "high",
+        "n_units": 450
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.271,
+          28.531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mayapuri Industrial Area",
+        "sector": "metal",
+        "emission_intensity": "high",
+        "n_units": 320
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.133,
+          28.627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wazirpur Industrial Area",
+        "sector": "steel",
+        "emission_intensity": "high",
+        "n_units": 280
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.168,
+          28.697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bawana Industrial Area",
+        "sector": "manufacturing",
+        "emission_intensity": "medium",
+        "n_units": 200
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.051,
+          28.798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Narela Industrial Area",
+        "sector": "mixed",
+        "emission_intensity": "medium",
+        "n_units": 180
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.094,
+          28.853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Patparganj Industrial Area",
+        "sector": "electronics",
+        "emission_intensity": "low",
+        "n_units": 150
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.288,
+          28.623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Noida Sector 63",
+        "sector": "IT",
+        "emission_intensity": "low",
+        "n_units": 400
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.375,
+          28.627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghaziabad Industrial Area",
+        "sector": "mixed",
+        "emission_intensity": "high",
+        "n_units": 350
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.454,
+          28.669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Faridabad Industrial Area",
+        "sector": "automotive",
+        "emission_intensity": "high",
+        "n_units": 420
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.318,
+          28.408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "IMT Manesar",
+        "sector": "automotive",
+        "emission_intensity": "medium",
+        "n_units": 280
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.938,
+          28.358
+        ]
+      }
+    }
+  ]
+}

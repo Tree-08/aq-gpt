@@ -1,0 +1,277 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ring Road (Inner)",
+        "type": "arterial",
+        "traffic_index": 0.95,
+        "length_km": 48
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.15,
+            28.58
+          ],
+          [
+            77.2,
+            28.55
+          ],
+          [
+            77.28,
+            28.58
+          ],
+          [
+            77.3,
+            28.65
+          ],
+          [
+            77.25,
+            28.7
+          ],
+          [
+            77.18,
+            28.68
+          ],
+          [
+            77.15,
+            28.58
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NH-48 (Delhi-Gurgaon)",
+        "type": "highway",
+        "traffic_index": 0.92,
+        "length_km": 25
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.18,
+            28.58
+          ],
+          [
+            77.1,
+            28.52
+          ],
+          [
+            77.02,
+            28.45
+          ],
+          [
+            76.95,
+            28.4
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NH-24 (Delhi-Meerut)",
+        "type": "highway",
+        "traffic_index": 0.88,
+        "length_km": 30
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.28,
+            28.63
+          ],
+          [
+            77.35,
+            28.65
+          ],
+          [
+            77.45,
+            28.68
+          ],
+          [
+            77.55,
+            28.7
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GT Road (Karnal)",
+        "type": "highway",
+        "traffic_index": 0.85,
+        "length_km": 35
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.22,
+            28.72
+          ],
+          [
+            77.18,
+            28.8
+          ],
+          [
+            77.15,
+            28.88
+          ],
+          [
+            77.12,
+            28.95
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mathura Road",
+        "type": "arterial",
+        "traffic_index": 0.82,
+        "length_km": 20
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.25,
+            28.6
+          ],
+          [
+            77.28,
+            28.55
+          ],
+          [
+            77.3,
+            28.48
+          ],
+          [
+            77.32,
+            28.42
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Outer Ring Road",
+        "type": "arterial",
+        "traffic_index": 0.78,
+        "length_km": 65
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.08,
+            28.6
+          ],
+          [
+            77.05,
+            28.68
+          ],
+          [
+            77.1,
+            28.78
+          ],
+          [
+            77.22,
+            28.82
+          ],
+          [
+            77.35,
+            28.78
+          ],
+          [
+            77.4,
+            28.65
+          ],
+          [
+            77.35,
+            28.55
+          ],
+          [
+            77.25,
+            28.48
+          ],
+          [
+            77.12,
+            28.5
+          ],
+          [
+            77.08,
+            28.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yamuna Expressway",
+        "type": "expressway",
+        "traffic_index": 0.75,
+        "length_km": 40
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.32,
+            28.55
+          ],
+          [
+            77.4,
+            28.48
+          ],
+          [
+            77.48,
+            28.42
+          ],
+          [
+            77.55,
+            28.35
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DND Flyway",
+        "type": "expressway",
+        "traffic_index": 0.9,
+        "length_km": 9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.25,
+            28.6
+          ],
+          [
+            77.32,
+            28.58
+          ],
+          [
+            77.36,
+            28.58
+          ]
+        ]
+      }
+    }
+  ]
+}

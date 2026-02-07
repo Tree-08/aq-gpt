@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Central Vista Project",
+        "area_sqm": 300000,
+        "dust_control": "partial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.21,
+          28.615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dwarka Expressway Construction",
+        "area_sqm": 500000,
+        "dust_control": "minimal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.98,
+          28.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jewar Airport Site",
+        "area_sqm": 1200000,
+        "dust_control": "partial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58,
+          28.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Metro Phase 4 - Various",
+        "area_sqm": 200000,
+        "dust_control": "good"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.25,
+          28.65
+        ]
+      }
+    }
+  ]
+}

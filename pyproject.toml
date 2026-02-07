@@ -1,0 +1,22 @@
+[project]
+name = "aqgpt"
+version = "0.1.0"
+description = "Air Quality GPT - LLM-powered AQ analysis and source attribution"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.30",
+    "pandas>=2.0",
+    "geopandas>=0.14",
+    "pydeck>=0.8",
+    "shapely>=2.0",
+    "google-genai>=1.0",
+    "pyarrow>=14.0",
+    "numpy>=1.24",
+    "plotly>=5.18",
+    "folium>=0.15",
+    "streamlit-folium>=0.18",
+    "scipy>=1.15.3",
+]
+
+[project.scripts]
+aqgpt = "aqgpt.app:main"
