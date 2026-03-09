@@ -218,6 +218,24 @@ def detect_events(t0, t1):
 def render_current_conditions(lat, lon, radius_km, pollutant, t0, t1):
     """Rich current conditions view with AQI card, trend, comparison."""
     aq_summary = aq.get_aq_summary(lat, lon, radius_km, pollutant, t0, t1)
+    
+    # 1. Clean the data immediately
+    if not aq_summary.empty:
+        # Filter out NaNs and Zeros (offline sensors)
+        aq_summary = aq_summary.dropna(subset=["mean"])
+        aq_summary = aq_summary[aq_summary["mean"] > 0]
+
+    # 2. Check if we have ANY data at all for the UI cards
+    if aq_summary.empty:
+        st.warning("No data available for this location and time range.")
+        return
+
+    # 3. Inform about heatmap limitations ONLY if relevant (e.g., in spatial views)
+    # In this specific function, we don't render a heatmap, so you might not 
+    # even need this check here. But if you keep it:
+    if len(aq_summary) < 3:
+        st.info("Note: Limited number of active stations detected.")
+    
     aq_ts = aq.get_aq_timeseries(lat, lon, radius_km, pollutant, t0, t1)
     wind = met.dominant_wind(t0, t1)
     blh = met.get_blh_summary(t0, t1)
@@ -874,7 +892,7 @@ def render_intervention_analysis(lat, lon, radius_km, pollutant, t0, t1):
 
     # Merge station locations with AQ data
     if not stations_df.empty:
-        station_data = stations_df.merge(aq_summary[["station_id", "mean"]], on="station_id", how="left")
+        station_data = stations_df.merge(aq_summary[["station_id", "mean"]], on="station_id", how="inner")
     else:
         st.warning("No station data.")
         return
@@ -1410,7 +1428,7 @@ def render_spatial_map(lat, lon, radius_km, pollutant, t0, t1, tile_choice):
 
     # Stations colored by AQ level
     if not stations_df.empty and not aq_summary.empty:
-        merged = stations_df.merge(aq_summary[["station_id", "mean", "max"]], on="station_id", how="left")
+        merged = stations_df.merge(aq_summary[["station_id", "mean", "max"]], on="station_id", how="inner")
 
         for _, row in merged.iterrows():
             val = row["mean"] if pd.notna(row["mean"]) else 0
@@ -1594,7 +1612,7 @@ pollutant = st.sidebar.selectbox("Pollutant", ["PM2.5", "PM10", "NO2", "SO2", "O
 time_opt = st.sidebar.selectbox("Window", ["Last 24h", "Last 7d", "Last 30d"])
 tile_choice = st.sidebar.selectbox("Map tiles", list(TILES.keys()))
 
-now = datetime(2025, 2, 4, 23, 0)
+now = datetime(2025, 12, 23, 23, 0)
 deltas = {"Last 24h": 1, "Last 7d": 7, "Last 30d": 30}
 t0 = (now - timedelta(days=deltas[time_opt])).isoformat()
 t1 = now.isoformat()

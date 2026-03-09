@@ -5,13 +5,13 @@ import os
 import time
 from datetime import datetime
 from pathlib import Path
-
+from dotenv import load_dotenv
 from google import genai
 
 from aqgpt.tools import aq, met, sources, attribution, satellite
 
 SYSTEM_PROMPT = (Path(__file__).parent / "prompts" / "system.txt").read_text()
-
+load_dotenv()
 
 def _get_client():
     api_key = os.environ.get("GEMINI_API_KEY", "")
@@ -283,12 +283,12 @@ Respond using only the evidence above. If the evidence is insufficient, say so.
     t_start = time.time()
     try:
         response = client.models.generate_content(
-            model="gemini-2.0-flash",
+            model="gemini-2.5-flash",
             contents=prompt,
         )
         llm_time = int((time.time() - t_start) * 1000)
         tool_calls.append({
-            "function": "gemini-2.0-flash",
+            "function": "gemini-2.5-flash",
             "args": {"prompt_length": f"{len(prompt)} chars"},
             "time_ms": llm_time,
             "result_size": len(response.text),
